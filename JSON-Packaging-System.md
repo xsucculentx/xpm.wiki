@@ -1,0 +1,16 @@
+# JSON documentation
+## Intro
+Xpm installs packages using .JSON files, These files contain metadata for the package. an example:  
+```json
+{
+  "Build": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v7.9.2/npp.7.9.2.portable.zip",
+  "Name": "notepad++",
+  "Author": "don ho",
+  "Maintainer": "succulent",
+  "Description": "A Simple notepad replacement.",
+  "Version": 7.9,
+  "License": "GPLv2",
+  "Hooks": "",
+  "MainEXE": ".\notepad++.exe"
+}
+```
